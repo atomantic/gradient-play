@@ -34,6 +34,7 @@ module.exports = {
       env: {
         NODE_ENV: 'development',
         TZ: 'UTC',
+        PORT: 5571,
         VITE_API_URL: 'http://127.0.0.1:5572'
       }
     }
